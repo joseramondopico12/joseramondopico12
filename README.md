@@ -1,5 +1,5 @@
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=joseramondopico12&theme=transparent&show_icons=true)
-#![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=joseramondopico12&exclude_repo=github-readme-stats,anuraghazra.github.io)
+
 <a href="mailto:josedopicobarroso@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
