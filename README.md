@@ -33,6 +33,8 @@ He trabajado en el **diseño, configuración y gestión de redes**, así como en
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,bash,powershell,git,github,vscode&theme=dark" alt="Skill Icons" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logo=mikrotik&logoColor=white" alt="MikroTik" />
 </div>
 
 - 🌐 **Redes (Especialidad):** TCP/IP, diseño, configuración, diagnóstico y mantenimiento.
